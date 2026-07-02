@@ -1,6 +1,5 @@
-<![CDATA[<div align="center">
+<div align="center">
 
-<!-- Logo & Title -->
 <img src="src/components/logo.png" alt="QWay Healthcare Logo" width="120" />
 
 # 🏥 QWay Healthcare
@@ -20,31 +19,57 @@
 </p>
 
 <p align="center">
-  <a href="#-about-the-company">About</a> •
-  <a href="#-website-architecture">Architecture</a> •
-  <a href="#-revenue-cycle-flow">RCM Flow</a> •
-  <a href="#-tech-stack">Tech Stack</a> •
-  <a href="#-getting-started">Get Started</a> •
+  <a href="#-about-the-company">About</a> ·
+  <a href="#-website-architecture">Architecture</a> ·
+  <a href="#-revenue-cycle-flow">RCM Flow</a> ·
+  <a href="#-tech-stack">Tech Stack</a> ·
+  <a href="#-getting-started">Get Started</a> ·
   <a href="#-deployment">Deploy</a>
 </p>
 
-<br />
+</div>
 
 ---
 
-</div>
+## 📑 Table of Contents
 
-<br />
+- [🏢 About the Company](#-about-the-company)
+- [📊 By The Numbers](#-by-the-numbers)
+- [🌐 Website Architecture](#-website-architecture)
+- [💰 Revenue Cycle Flow](#-revenue-cycle-flow)
+- [🧠 AI Governance Engine](#-ai-governance-engine)
+- [🏛️ Who We Serve](#-who-we-serve)
+- [🏗️ Tech Stack](#-tech-stack)
+- [🎨 Design System](#-design-system)
+- [📂 Project Structure](#-project-structure)
+- [🚀 Getting Started](#-getting-started)
+- [🌍 Deployment](#-deployment)
+- [🔒 Security & Compliance](#-security--compliance)
+- [📫 Contact](#-contact)
+- [📄 License](#-license)
+
+---
 
 ## 🏢 About the Company
 
 **QWay Healthcare** is a leading AI-enabled healthcare revenue authority headquartered in **Cranbury, New Jersey** with operational offices in **Chennai, India**. We specialize in transforming the financial health of healthcare organizations dealing with constant unpredictability in their revenue cycles.
 
-<table>
-<tr>
-<td width="50%">
+We prevent denial-driving errors **before** claims are submitted, increase clean claim rates, accelerate reimbursement, and stabilize cash flow — **without adding headcount.**
 
-### 📊 By The Numbers
+> *"The result: **measurable control** instead of constant reaction."*
+
+### Core Capabilities
+
+- 🤖 **AI-Powered Medical Coding** — ICD-10, CPT, HCPCS auto-assignment
+- 🛡️ **Clean Claim Governance** — Pre-submission scrubbing
+- 📡 **EDI Enrollment & Clearinghouse** — Payer connectivity
+- 💸 **Old A/R Recovery & Denial Management** — Aged receivables recovery
+- 📋 **Provider Credentialing** — CAQH management at scale
+- 🏥 **EHR Support & Integration** — Workflow automation
+
+---
+
+## 📊 By The Numbers
 
 | Metric | Value |
 |:---|:---|
@@ -57,32 +82,7 @@
 | ⏱️ A/R Collection Cycle | **< 28 Days** |
 | 📈 Average Client ROI | **3.5x** |
 
-</td>
-<td width="50%">
-
-### 🎯 What We Do
-
-We prevent denial-driving errors **before** claims are submitted, increase clean claim rates, accelerate reimbursement, and stabilize cash flow — **without adding headcount.**
-
-> *"The result: **measurable control** instead of constant reaction."*
-
-**Core Capabilities:**
-- 🤖 AI-Powered Medical Coding
-- 🛡️ Clean Claim Governance
-- 📡 EDI Enrollment & Clearinghouse
-- 💸 Old A/R Recovery & Denial Management
-- 📋 Provider Credentialing
-- 🏥 EHR Support & Integration
-
-</td>
-</tr>
-</table>
-
-<br />
-
 ---
-
-<br />
 
 ## 🌐 Website Architecture
 
@@ -152,11 +152,7 @@ graph TB
     style DATA fill:#0D1B2A,stroke:#FF6900,stroke-width:2px,color:#F1F1F1
 ```
 
-<br />
-
 ---
-
-<br />
 
 ## 💰 Revenue Cycle Flow
 
@@ -165,13 +161,9 @@ graph TB
 ```mermaid
 flowchart LR
     A["📋 <b>STAGE 01</b><br/>──────────────<br/>Patient Intake<br/><i>Eligibility · Prior Auth<br/>Demographics Capture</i><br/>──────────────<br/>✅ 99.8% Match Rate"]
-
     B["🛡️ <b>STAGE 02</b><br/>──────────────<br/>Charge & Code<br/><i>CPC/CCS Coding<br/>DRG/HCC Verification</i><br/>──────────────<br/>✅ 99.1% Accuracy"]
-
     C["📡 <b>STAGE 03</b><br/>──────────────<br/>Submission Gateway<br/><i>EDI Clearinghouse<br/>Rejection Resolution</i><br/>──────────────<br/>✅ 99.2% Clean Claims"]
-
     D["💸 <b>STAGE 04</b><br/>──────────────<br/>A/R & Reconcile<br/><i>Aged A/R Recovery<br/>Payment Posting</i><br/>──────────────<br/>✅ < 28 Days Cycle"]
-
     E["⚡ <b>STAGE 05</b><br/>──────────────<br/>Denial Resolver<br/><i>Appeal Routing<br/>Root-Cause Analytics</i><br/>──────────────<br/>✅ 85.2% Recovery"]
 
     A ==>|"AI Validated"| B
@@ -187,11 +179,7 @@ flowchart LR
     style E fill:#063E70,stroke:#FF6900,stroke-width:3px,color:#F1F1F1
 ```
 
-<br />
-
 ---
-
-<br />
 
 ## 🧠 AI Governance Engine
 
@@ -236,63 +224,43 @@ flowchart TB
     style OUTPUTS fill:#1B2838,stroke:#1467B3,stroke-width:2px,color:#F1F1F1
 ```
 
-<br />
+---
+
+## 🏛️ Who We Serve
+
+```mermaid
+mindmap
+  root(("🏥<br/>QWay<br/>Healthcare"))
+    🏢 Hospitals & Health Systems
+      Multi-facility RCM
+      Enterprise coding
+      DRG optimization
+    👨‍⚕️ Physician Groups
+      Practice management
+      Specialty billing
+      Provider credentialing
+    💻 EHR & Tech Companies
+      Integration support
+      Workflow automation
+      Compliance audits
+    📋 Credentialing
+      500K+ applications
+      Payer enrollment
+      CAQH management
+```
 
 ---
 
-<br />
-
 ## 🏗️ Tech Stack
 
-<table>
-<tr>
-<td align="center" width="20%">
-
-**Frontend**
-
-<img src="https://img.shields.io/badge/-React_19-61DAFB?style=flat-square&logo=react&logoColor=black" />
-<br/>
-<img src="https://img.shields.io/badge/-TypeScript_5.9-3178C6?style=flat-square&logo=typescript&logoColor=white" />
-
-</td>
-<td align="center" width="20%">
-
-**Styling**
-
-<img src="https://img.shields.io/badge/-Tailwind_v4-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/-CSS_Animations-1572B6?style=flat-square&logo=css3&logoColor=white" />
-
-</td>
-<td align="center" width="20%">
-
-**Build**
-
-<img src="https://img.shields.io/badge/-Vite_7-646CFF?style=flat-square&logo=vite&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/-SingleFile_Plugin-FF6900?style=flat-square" />
-
-</td>
-<td align="center" width="20%">
-
-**Deployment**
-
-<img src="https://img.shields.io/badge/-Vercel-000?style=flat-square&logo=vercel&logoColor=white" />
-<br/>
-<img src="https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white" />
-
-</td>
-<td align="center" width="20%">
-
-**Security**
-
-<img src="https://img.shields.io/badge/-HIPAA-FF0000?style=flat-square" />
-<br/>
-<img src="https://img.shields.io/badge/-HSTS_Preload-006400?style=flat-square" />
-
-</td>
-</tr>
-</table>
+| Layer | Technology |
+|:---|:---|
+| **Framework** | React 19.2 + TypeScript 5.9 |
+| **Styling** | Tailwind CSS v4 + custom CSS animations |
+| **Build Tool** | Vite 7.3 with `vite-plugin-singlefile` |
+| **Routing** | Custom hash-based router (no external dependency) |
+| **Deployment** | Vercel & Netlify (zero-config) |
+| **Compliance** | HIPAA-aware, HSTS preload, CSP headers |
 
 ### Key Technical Features
 
@@ -309,11 +277,24 @@ flowchart TB
 | 📱 **Fully Responsive** | Mobile-first grid layouts with breakpoint-aware components |
 | 🎯 **Live Clock** | Real-time IST clock in navigation ticker bar |
 
-<br />
-
 ---
 
-<br />
+## 🎨 Design System
+
+The website uses a premium editorial design language inspired by healthcare authority and trust.
+
+| Token | Value | Usage |
+|:---|:---|:---|
+| 🔵 **Primary Blue** | `#1467B3` | Brand primary, CTAs, data accents |
+| 🟠 **Accent Orange** | `#FF6900` | Highlights, emphasis, energy |
+| ⬛ **Ink** | `#121C27` | Body text, headings |
+| ⬜ **Paper** | `#F5F0EB` | Background surfaces |
+| 🦴 **Bone** | `#F1F1F1` | Light backgrounds, cards |
+| 🔷 **Deep Navy** | `#063E70` | Dark sections, footer |
+
+**Typography:** Display (bold sans), Serif Italic (editorial accents), Mono (data/metrics)
+
+---
 
 ## 📂 Project Structure
 
@@ -361,11 +342,7 @@ QwayHealthCare/
     └── 📄 index.html                # Self-contained single-file bundle
 ```
 
-<br />
-
 ---
-
-<br />
 
 ## 🚀 Getting Started
 
@@ -387,24 +364,15 @@ cd QwayHealthCare
 npm install
 ```
 
-### Development
+### Available Scripts
 
-```bash
-# Start development server with hot reload
-npm run dev
-
-# Build for production (single-file HTML)
-npm run build
-
-# Preview production build
-npm run preview
-```
-
-<br />
+| Script | Description |
+|:---|:---|
+| `npm run dev` | Start the Vite development server with HMR |
+| `npm run build` | Build a production single-file HTML bundle into `dist/` |
+| `npm run preview` | Preview the production build locally |
 
 ---
-
-<br />
 
 ## 🌍 Deployment
 
@@ -454,15 +422,11 @@ flowchart LR
 
 [![Deploy to Netlify](https://www.netlify.com/img/deploy/button.svg)](https://app.netlify.com/start/deploy?repository=https://github.com/Sudarsan003-max/QwayHealthCare)
 
-<br />
-
 ---
-
-<br />
 
 ## 🔒 Security & Compliance
 
-QWay Healthcare maintains **HIPAA-compliant** web infrastructure with the following security measures:
+QWay Healthcare maintains **HIPAA-compliant** web infrastructure with the following security headers:
 
 | Header | Value | Purpose |
 |:---|:---|:---|
@@ -474,100 +438,31 @@ QWay Healthcare maintains **HIPAA-compliant** web infrastructure with the follow
 | `Content-Security-Policy` | Custom CSP rules | Controls resource loading |
 | `Permissions-Policy` | Camera, mic, geo disabled | Restricts browser APIs |
 
-<br />
-
 ---
-
-<br />
-
-## 🏛️ Who We Serve
-
-```mermaid
-mindmap
-  root(("🏥<br/>QWay<br/>Healthcare"))
-    🏢 Hospitals & Health Systems
-      Multi-facility RCM
-      Enterprise coding
-      DRG optimization
-    👨‍⚕️ Physician Groups
-      Practice management
-      Specialty billing
-      Provider credentialing
-    💻 EHR & Tech Companies
-      Integration support
-      Workflow automation
-      Compliance audits
-    📋 Credentialing
-      500K+ applications
-      Payer enrollment
-      CAQH management
-```
-
-<br />
-
----
-
-<br />
-
-## 🎨 Design System
-
-The website uses a premium editorial design language inspired by healthcare authority and trust.
-
-| Token | Value | Usage |
-|:---|:---|:---|
-| 🔵 **Primary Blue** | `#1467B3` | Brand primary, CTAs, data accents |
-| 🟠 **Accent Orange** | `#FF6900` | Highlights, emphasis, energy |
-| ⬛ **Ink** | `#121C27` | Body text, headings |
-| ⬜ **Paper** | `#F5F0EB` | Background surfaces |
-| 🦴 **Bone** | `#F1F1F1` | Light backgrounds, cards |
-| 🔷 **Deep Navy** | `#063E70` | Dark sections, footer |
-
-**Typography:** Display (bold sans), Serif Italic (editorial accents), Mono (data/metrics)
-
-<br />
-
----
-
-<br />
 
 ## 📫 Contact
 
-<table>
-<tr>
-<td width="50%">
+| Region | Location |
+|:---|:---|
+| 🇺🇸 **US Headquarters** | Cranbury, New Jersey |
+| 🇮🇳 **Operations Office** | Chennai, India |
 
-### 🇺🇸 US Headquarters
-**Cranbury, New Jersey**
-<br />
+**Online**
 
-### 🇮🇳 Operations Office
-**Chennai, India**
+- 🌐 **Website:** [qwayhealthcare.com](https://qwayhealthcare.com)
+- 💻 **GitHub:** [Sudarsan003-max](https://github.com/Sudarsan003-max)
 
-</td>
-<td width="50%">
+**Get in Touch**
 
-### 🌐 Online
-- **Website:** [qwayhealthcare.com](https://qwayhealthcare.com)
-- **GitHub:** [Sudarsan003-max](https://github.com/Sudarsan003-max)
-
-### 📧 Get in Touch
 Request a free billing & coding audit, custom ROI report, or HIPAA-compliant SLA consultation through the website contact form.
-
-</td>
-</tr>
-</table>
-
-<br />
 
 ---
 
-<br />
+## 📄 License
+
+This project is private and proprietary. © 2025 QWay Healthcare. All rights reserved.
 
 <div align="center">
-
-**Built with ❤️ for Healthcare**
-
-<sub>© 2025 QWay Healthcare. All rights reserved.</sub>
 
 <br />
 
@@ -575,5 +470,9 @@ Request a free billing & coding audit, custom ROI report, or HIPAA-compliant SLA
 <img src="https://img.shields.io/badge/SOC_2-Type_II-1467B3?style=for-the-badge" />
 <img src="https://img.shields.io/badge/99.2%25-Clean_Claim_Rate-FF6900?style=for-the-badge" />
 
+<br />
+<br />
+
+**Built with ❤️ for Healthcare**
+
 </div>
-]]>
